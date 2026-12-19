@@ -108,6 +108,7 @@ export function VoiceCallControls({
           )}
         </button>
 
+        {/* Botón de pruebas para simular micro-corte temporalmente deshabilitado
         {onSimulateMicroCut && (
           <button
             type='button'
@@ -125,7 +126,7 @@ export function VoiceCallControls({
             <WifiOff className={cn('size-3.5', isSimulatingMicroCut && 'animate-pulse')} />
             <span>Micro-corte</span>
           </button>
-        )}
+        )} */}
 
         <input
           ref={fileInputRef}
